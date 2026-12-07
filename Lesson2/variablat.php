@@ -1,7 +1,9 @@
 <?php
 $schoolname = "My School";
 
-echo "Welcome to $schoolname!";
+$name ="Baba"
+
+echo "Welcome to $name!";
 
 
 
